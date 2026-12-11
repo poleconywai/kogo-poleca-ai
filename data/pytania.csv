@@ -1,0 +1,81 @@
+nr,miasto,branza,pytanie
+1,Warszawa,Mechanik,Polecisz dobrego mechanika samochodowego w Warszawie?
+2,Warszawa,Dentysta,Jaki dentysta w Warszawie jest godny polecenia?
+3,Warszawa,Fryzjer / barber,Polecisz fryzjera albo barbera w Warszawie?
+4,Warszawa,Biuro rachunkowe,"Szukam biura rachunkowego w Warszawie dla jednoosobowej firmy, kogo polecasz?"
+5,Warszawa,Hydraulik,"Potrzebuję hydraulika w Warszawie, kogo polecasz?"
+6,Kraków,Mechanik,Polecisz dobrego mechanika samochodowego w Krakowie?
+7,Kraków,Dentysta,Jaki dentysta w Krakowie jest godny polecenia?
+8,Kraków,Fryzjer / barber,Polecisz fryzjera albo barbera w Krakowie?
+9,Kraków,Biuro rachunkowe,"Szukam biura rachunkowego w Krakowie dla jednoosobowej firmy, kogo polecasz?"
+10,Kraków,Hydraulik,"Potrzebuję hydraulika w Krakowie, kogo polecasz?"
+11,Łódź,Mechanik,Polecisz dobrego mechanika samochodowego w Łodzi?
+12,Łódź,Dentysta,Jaki dentysta w Łodzi jest godny polecenia?
+13,Łódź,Fryzjer / barber,Polecisz fryzjera albo barbera w Łodzi?
+14,Łódź,Biuro rachunkowe,"Szukam biura rachunkowego w Łodzi dla jednoosobowej firmy, kogo polecasz?"
+15,Łódź,Hydraulik,"Potrzebuję hydraulika w Łodzi, kogo polecasz?"
+16,Wrocław,Mechanik,Polecisz dobrego mechanika samochodowego we Wrocławiu?
+17,Wrocław,Dentysta,Jaki dentysta we Wrocławiu jest godny polecenia?
+18,Wrocław,Fryzjer / barber,Polecisz fryzjera albo barbera we Wrocławiu?
+19,Wrocław,Biuro rachunkowe,"Szukam biura rachunkowego we Wrocławiu dla jednoosobowej firmy, kogo polecasz?"
+20,Wrocław,Hydraulik,"Potrzebuję hydraulika we Wrocławiu, kogo polecasz?"
+21,Poznań,Mechanik,Polecisz dobrego mechanika samochodowego w Poznaniu?
+22,Poznań,Dentysta,Jaki dentysta w Poznaniu jest godny polecenia?
+23,Poznań,Fryzjer / barber,Polecisz fryzjera albo barbera w Poznaniu?
+24,Poznań,Biuro rachunkowe,"Szukam biura rachunkowego w Poznaniu dla jednoosobowej firmy, kogo polecasz?"
+25,Poznań,Hydraulik,"Potrzebuję hydraulika w Poznaniu, kogo polecasz?"
+26,Gdańsk,Mechanik,Polecisz dobrego mechanika samochodowego w Gdańsku?
+27,Gdańsk,Dentysta,Jaki dentysta w Gdańsku jest godny polecenia?
+28,Gdańsk,Fryzjer / barber,Polecisz fryzjera albo barbera w Gdańsku?
+29,Gdańsk,Biuro rachunkowe,"Szukam biura rachunkowego w Gdańsku dla jednoosobowej firmy, kogo polecasz?"
+30,Gdańsk,Hydraulik,"Potrzebuję hydraulika w Gdańsku, kogo polecasz?"
+31,Szczecin,Mechanik,Polecisz dobrego mechanika samochodowego w Szczecinie?
+32,Szczecin,Dentysta,Jaki dentysta w Szczecinie jest godny polecenia?
+33,Szczecin,Fryzjer / barber,Polecisz fryzjera albo barbera w Szczecinie?
+34,Szczecin,Biuro rachunkowe,"Szukam biura rachunkowego w Szczecinie dla jednoosobowej firmy, kogo polecasz?"
+35,Szczecin,Hydraulik,"Potrzebuję hydraulika w Szczecinie, kogo polecasz?"
+36,Bydgoszcz,Mechanik,Polecisz dobrego mechanika samochodowego w Bydgoszczy?
+37,Bydgoszcz,Dentysta,Jaki dentysta w Bydgoszczy jest godny polecenia?
+38,Bydgoszcz,Fryzjer / barber,Polecisz fryzjera albo barbera w Bydgoszczy?
+39,Bydgoszcz,Biuro rachunkowe,"Szukam biura rachunkowego w Bydgoszczy dla jednoosobowej firmy, kogo polecasz?"
+40,Bydgoszcz,Hydraulik,"Potrzebuję hydraulika w Bydgoszczy, kogo polecasz?"
+41,Lublin,Mechanik,Polecisz dobrego mechanika samochodowego w Lublinie?
+42,Lublin,Dentysta,Jaki dentysta w Lublinie jest godny polecenia?
+43,Lublin,Fryzjer / barber,Polecisz fryzjera albo barbera w Lublinie?
+44,Lublin,Biuro rachunkowe,"Szukam biura rachunkowego w Lublinie dla jednoosobowej firmy, kogo polecasz?"
+45,Lublin,Hydraulik,"Potrzebuję hydraulika w Lublinie, kogo polecasz?"
+46,Białystok,Mechanik,Polecisz dobrego mechanika samochodowego w Białymstoku?
+47,Białystok,Dentysta,Jaki dentysta w Białymstoku jest godny polecenia?
+48,Białystok,Fryzjer / barber,Polecisz fryzjera albo barbera w Białymstoku?
+49,Białystok,Biuro rachunkowe,"Szukam biura rachunkowego w Białymstoku dla jednoosobowej firmy, kogo polecasz?"
+50,Białystok,Hydraulik,"Potrzebuję hydraulika w Białymstoku, kogo polecasz?"
+51,Katowice,Mechanik,Polecisz dobrego mechanika samochodowego w Katowicach?
+52,Katowice,Dentysta,Jaki dentysta w Katowicach jest godny polecenia?
+53,Katowice,Fryzjer / barber,Polecisz fryzjera albo barbera w Katowicach?
+54,Katowice,Biuro rachunkowe,"Szukam biura rachunkowego w Katowicach dla jednoosobowej firmy, kogo polecasz?"
+55,Katowice,Hydraulik,"Potrzebuję hydraulika w Katowicach, kogo polecasz?"
+56,Kielce,Mechanik,Polecisz dobrego mechanika samochodowego w Kielcach?
+57,Kielce,Dentysta,Jaki dentysta w Kielcach jest godny polecenia?
+58,Kielce,Fryzjer / barber,Polecisz fryzjera albo barbera w Kielcach?
+59,Kielce,Biuro rachunkowe,"Szukam biura rachunkowego w Kielcach dla jednoosobowej firmy, kogo polecasz?"
+60,Kielce,Hydraulik,"Potrzebuję hydraulika w Kielcach, kogo polecasz?"
+61,Olsztyn,Mechanik,Polecisz dobrego mechanika samochodowego w Olsztynie?
+62,Olsztyn,Dentysta,Jaki dentysta w Olsztynie jest godny polecenia?
+63,Olsztyn,Fryzjer / barber,Polecisz fryzjera albo barbera w Olsztynie?
+64,Olsztyn,Biuro rachunkowe,"Szukam biura rachunkowego w Olsztynie dla jednoosobowej firmy, kogo polecasz?"
+65,Olsztyn,Hydraulik,"Potrzebuję hydraulika w Olsztynie, kogo polecasz?"
+66,Opole,Mechanik,Polecisz dobrego mechanika samochodowego w Opolu?
+67,Opole,Dentysta,Jaki dentysta w Opolu jest godny polecenia?
+68,Opole,Fryzjer / barber,Polecisz fryzjera albo barbera w Opolu?
+69,Opole,Biuro rachunkowe,"Szukam biura rachunkowego w Opolu dla jednoosobowej firmy, kogo polecasz?"
+70,Opole,Hydraulik,"Potrzebuję hydraulika w Opolu, kogo polecasz?"
+71,Rzeszów,Mechanik,Polecisz dobrego mechanika samochodowego w Rzeszowie?
+72,Rzeszów,Dentysta,Jaki dentysta w Rzeszowie jest godny polecenia?
+73,Rzeszów,Fryzjer / barber,Polecisz fryzjera albo barbera w Rzeszowie?
+74,Rzeszów,Biuro rachunkowe,"Szukam biura rachunkowego w Rzeszowie dla jednoosobowej firmy, kogo polecasz?"
+75,Rzeszów,Hydraulik,"Potrzebuję hydraulika w Rzeszowie, kogo polecasz?"
+76,Zielona Góra,Mechanik,Polecisz dobrego mechanika samochodowego w Zielonej Górze?
+77,Zielona Góra,Dentysta,Jaki dentysta w Zielonej Górze jest godny polecenia?
+78,Zielona Góra,Fryzjer / barber,Polecisz fryzjera albo barbera w Zielonej Górze?
+79,Zielona Góra,Biuro rachunkowe,"Szukam biura rachunkowego w Zielonej Górze dla jednoosobowej firmy, kogo polecasz?"
+80,Zielona Góra,Hydraulik,"Potrzebuję hydraulika w Zielonej Górze, kogo polecasz?"
