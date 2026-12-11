@@ -1,0 +1,15 @@
+{
+  "nazwa": "Auto Serwis Przykład",
+  "opis": "Warsztat samochodowy: mechanika, diagnostyka komputerowa, klimatyzacja.",
+  "adres": "ul. Przykładowa 1, 00-000 Miasto",
+  "telefon": "000 000 000",
+  "godziny": "pon.–pt. 8:00–17:00",
+  "obszar": "Miasto i okolice",
+  "strony": [
+    {"tytul": "Cennik", "url": "https://example.com/cennik", "opis": "ceny usług"},
+    {"tytul": "Kontakt", "url": "https://example.com/kontakt", "opis": "adres, mapa, telefon"}
+  ],
+  "faq": [
+    {"pytanie": "Czy trzeba się umawiać?", "odpowiedz": "Tak, najlepiej telefonicznie dzień wcześniej."}
+  ]
+}
